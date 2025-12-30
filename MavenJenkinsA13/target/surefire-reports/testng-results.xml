@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[This is case1]]>
+    </line>
+    <line>
+      <![CDATA[This is case2]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-30T10:26:53 IST" name="Surefire suite" finished-at="2025-12-30T10:26:53 IST" duration-ms="63">
+    <groups>
+    </groups>
+    <test started-at="2025-12-30T10:26:53 IST" name="Surefire test" finished-at="2025-12-30T10:26:53 IST" duration-ms="63">
+      <class name="sample.DemoTest">
+        <test-method signature="case2()[pri:0, instance:sample.DemoTest@1a04f701]" started-at="2025-12-30T10:26:53 IST" name="case2" finished-at="2025-12-30T10:26:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case2]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case2 -->
+      </class> <!-- sample.DemoTest -->
+      <class name="demo.SampleTest">
+        <test-method signature="case1()[pri:0, instance:demo.SampleTest@63a65a25]" started-at="2025-12-30T10:26:53 IST" name="case1" finished-at="2025-12-30T10:26:53 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case1]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case1 -->
+      </class> <!-- demo.SampleTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
